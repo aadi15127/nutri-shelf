@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriShelf | Smart Kitchen Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="logo">Nutri<span>Shelf</span></div>
+        <div class="nav-links">
+            <button id="addBtn"><i class="fas fa-plus"></i> Add Item</button>
+        </div>
+    </nav>
+
+    <main>
+        <section class="stats-container">
+            <div class="stat-card">
+                <h3 id="totalItems">0</h3>
+                <p>Items in Pantry</p>
+            </div>
+            <div class="stat-card warning">
+                <h3 id="expiringSoon">0</h3>
+                <p>Expiring Soon</p>
+            </div>
+        </section>
+
+        <section class="inventory-section">
+            <div class="header-flex">
+                <h2>My Inventory</h2>
+                <input type="text" id="searchInput" placeholder="Search ingredients...">
+            </div>
+            <div id="pantryGrid" class="grid">
+                </div>
+        </section>
+    </main>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h3>Add New Ingredient</h3>
+            <input type="text" id="itemName" placeholder="Item Name (e.g. Milk)">
+            <input type="date" id="expDate">
+            <select id="category">
+                <option value="Dairy">Dairy</option>
+                <option value="Vegetables">Vegetables</option>
+                <option value="Grains">Grains</option>
+                <option value="Protein">Protein</option>
+            </select>
+            <div class="modal-actions">
+                <button id="saveBtn">Save Item</button>
+                <button id="closeBtn">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
